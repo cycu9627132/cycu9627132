@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-<!--
+鋒兄公關資訊
+
 **cycu9627132/cycu9627132** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -13,4 +14,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
